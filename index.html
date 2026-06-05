@@ -1,132 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./styles.css">
-    <title>Portifólio</title>
+    <meta name="description" content="Portfólio profissional de [Seu Nome] - Soluções modernas e de alto impacto.">
+    <title>Ismael Vieira Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
 </head>
-
 
 <body>
 
-    <header>
+    <header class="main-header">
+        <a href="#" class="logo">Ismael Vieira</a>
 
-
-        <nav>
-            <ul class="nav-list">
-                <li><a href="#Projeto">Projeto</a></li>
-                <li><a href="#Sobre">Sobre</a></li>
-                <li><a href="#Contato">Contato</a></li>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#results">Resultados</a></li>
+                <li><a href="#contact" class="btn-nav">Contato</a></li>
             </ul>
         </nav>
-
-
-
     </header>
 
     <main>
-            
-        <section id="Sobre">
-
-       
-
-            <img class="imag-cod"  src="./acssets/img.codigo.jpg" alt="img-cod">
-            
-        
-
-        <div class="textos">   
-
-            <h1>Ismael Vieira</h1>
-            <p>Sou desenvolvedor Frontend que transforma linhas de código em experiências digitais fluidas e intuitivas.
-            </p>
-        
-            <ul class="list-icon">
-                <li><img src="./acssets/html.png" alt="Html">-Html</li>
-                <li><img src="./acssets/css.png" alt="CSS">-CSS</li>
-                <li><img src="./acssets/javascriptt.webp" alt="Javascript">-JavaScript </li>
-            </ul>
-        </div>        
-        </section>
-
-
-        <section id="Projeto">
-
-            <div class="Card">
-
-                <h2>Projeto1</h2>
-
-                <img src="./acssets/projetonoble.png" alt="projeto1">
-
-                <a class="link" href="https://vieiradev-web.github.io/Noble-Finance/">Acesse Aqui</a>
-
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <span class="hero-subtitle">Disponível para novos projetos</span>
+                <h1 class="hero-title">Construindo experiências digitais <span>modernas e escaláveis</span>.</h1>
+                <p class="hero-text">Transformo ideias complexas em código limpo, design sofisticado e infraestrutura de
+                    alta performance.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Ver Projetos</a>
+                    <a href="#contact" class="btn btn-secondary">Vamos Conversar</a>
+                </div>
             </div>
-
-            <div class="Card">
-
-                <h2>Projeto2</h2>
-
-                <img src="./acssets/siteresponsivo.png" alt="projeto2">
-
-                <a class="link" href="https://vieiradev-web.github.io/Noble-Finance/">Acesse Aqui</a>
-
-            </div>
-
-            <div class="Card">
-
-                <h2>Projeto3</h2>
-
-                <img src="./acssets/conversordemoeda.png" alt="projeto2">
-
-                <a class="link" href="https://vieiradev-web.github.io/Noble-Finance/">Acesse Aqui</a>
-
-            </div>
-            <div class="paragrafo">
-                <p>Interfaces desenvolvidas com HTML, CSS e JavaScript, com foco em design responsivo, interatividade e
-                    boas práticas de desenvolvimento.</p>
-                <p>Muito trabalho, estudo, tempo de tela e dedicação para desenvolver minhas habilidades e conhecimento
-                    como desenvolvedor frontend, sempre buscando o meu melhor a cada dia. </p>
+            <div class="hero-image-box">
+                <img src="./acssets/foto_perfil-removebg-preview.png" alt="Foto de Perfil" class="hero-img">
+                <!-- Elemento de brilho que criamos antes fica atrás da foto -->
+                <div class="abstract-shape"></div>
             </div>
         </section>
 
-        <section id="Contato">
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <h2>Como posso ajudar o seu negócio</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="ph ph-lightning"></i>
+                    <h3>Alta Performance</h3>
+                    <p>Páginas rápidas, otimizadas para SEO e com excelente experiência de usuário.</p>
+                </div>
+                <div class="about-card">
+                    <i class="ph ph-code"></i>
+                    <h3>Código Limpo</h3>
+                    <p>Desenvolvimento estruturado, escalável e de fácil manutenção técnica.</p>
+                </div>
+                <div class="about-card">
+                    <i class="ph ph-device-mobile"></i>
+                    <h3>Design Responsivo</h3>
+                    <p>Interfaces que se adaptam perfeitamente a qualquer tamanho de tela.</p>
+                </div>
+            </div>
+        </section>
 
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <h2>Projetos em Destaque</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./acssets/convmoeda.png" alt="Preview do Projeto 1">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>JavaScript ES6</span>
+                            <span>API Integration</span>
+                            <span>CSS Grid</span>
+                        </div>
+                        <h3>Conversor de Moedas Inteligente</h3>
+                        <p>Aplicação web desenvolvida para conversão monetária com as principais moedas em tempo real. O
+                            projeto consome dados atualizados diretamente de uma API financeira, realizando cálculos
+                            instantâneos de câmbio de forma assíncrona.</p>
+                        <a href="https://vieiradev-web.github.io/conversordemoedas/" class="project-link"
+                            target="_blank">Ver projeto <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                </article>
 
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="./acssets/site.artur.png" alt="Preview do Projeto 2">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>UI/UX Design</span>
+                            <span>HTML/CSS</span>
+                            <span>SEO</span>
 
-            <a href="https://wa.me/5581985978329" target="_blank">
-                <img src="./acssets/zap.png" alt="zap">
-                <button>WhatsApp</button>
-            </a>
+                        </div>
+                        <h3>Landing Page - Advocacia Premium</h3>
+                        <p>Desenvolvimento de Landing Page de alta conversão estruturada especificamente para captação
+                            de leads jurídicos. O projeto combinou um design minimalista e sofisticado, transmitindo a
+                            seriedade e autoridade exigidas pelo setor, com uma arquitetura otimizada para transformar
+                            visitantes em consultas agendadas via WhatsApp.</p>
+                        <a href="https://vieiradev-web.github.io/SiteArtur/" class="project-link" target="_blank">Ver
+                            projeto <i class="ph ph-arrow-up-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
 
+        <section id="results" class="results-section">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <span class="stat-number">+20</span>
+                    <span class="stat-label">Projetos Entregues</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Satisfação dos Clientes</span>
+                </div>
+            </div>
 
+            <div class="testimonials">
+                <blockquote>
+                    <p>"O trabalho superou todas as expectativas. Entrega rápida, código limpo e comunicação impecável
+                        durante todo o processo."</p>
+                    <cite>- Artur Wanderley, SEO do escritório de Advocacia-</cite>
+                </blockquote>
+            </div>
+        </section>
 
-            <a href="mailto:ismaelvieira@mknetscm.com.br">
-                <img src="./acssets/email.png" alt="E-mail">
-                <button>E-mail</button>
-            </a>
-
-
-            <a href="https://github.com/vieiradev-web" target="_blank" rel="noopener noreferrer">
-                <img src="./acssets/github.png" alt="GitHub">
-                <button>GitHub</button>
-            </a>
-
+        <section id="contact" class="contact-section">
+            <div class="contact-content">
+                <h2>Pronto para tirar o seu projeto do papel?</h2>
+                <p>Estou disponível para freelas, contratos e projetos inovadores. Entre em contato agora mesmo!</p>
+                <a href="mailto:ismaelvieira.dev@gmail.com" class="btn btn-primary">Mande um E-mail</a>
+            </div>
         </section>
     </main>
 
-    <footer>
-
-        <p>Direitos Reservados</p>
-        <p>© 2026 - Dev Ismael Vieira </p>
-
-
+    <footer class="main-footer">
+        <p>&copy; 2026 ismaelvieiradev. Todos os direitos reservados.</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/ismaelvieiradev/" target="_blank">
+                <img class="icones-socias" src="./acssets/linkedin.png" alt="LinkedIn"> LinkedIn
+            </a>
+            <a href="https://github.com/vieiradev-web" target="_blank">
+                <img class="icones-socias" src="./acssets/github.png" alt="GitHub"> GitHub
+            </a>
+            <a href="https://wa.me/5581985978329?text=Olá,%20vi%20seu%20portfólio!" target="_blank">
+                <img class="icones-socias" src="./acssets/zap.png" alt="WhatsApp"> WhatsApp
+            </a>
+        </div>
     </footer>
 
-
-
+    <script src="script.js"></script>
 </body>
-
-<script src="./arquivo.js"></script>
 
 </html>
