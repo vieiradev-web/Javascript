@@ -9,7 +9,7 @@ Bem-vindo ao repositório do meu portfólio pessoal! Esta é uma Landing Page mo
 ## 🚀 Demonstração
 
 O projeto está publicado e pode ser acessado através do link abaixo:
-👉 [Acesse meu Portfólio Online](https://vieiradev-web.github.io) *(Substitua pelo seu link real da Vercel/GitHub Pages)*
+👉 [Acesse meu Portfólio Online]([https://vieiradev-web.github.io](https://vieiradev-web.github.io/Site-Portifolio/) *(Substitua pelo seu link real da Vercel/GitHub Pages)*
 
 ---
 
